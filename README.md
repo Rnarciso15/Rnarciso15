@@ -1,33 +1,36 @@
-## Hi there 👋
+![Rodrigo Narciso — Software Developer. Building reliable and secure software with .NET. Lisbon, Portugal.](profile-banner.svg)
 
-<!--
-**Rnarciso15/Rnarciso15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build desktop and web applications and APIs with .NET. I’m particularly interested in software architecture, application security and keeping systems maintainable as they evolve.
 
-Here are some ideas to get you started:
+## Toolkit
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-# Rodrigo Narciso
+| | Area | Technologies and practices |
+|:--:|:--|:--|
+| `</>` | Languages | C#, JavaScript, SQL |
+| `▦` | Frameworks | .NET, ASP.NET Core, WPF, Blazor, Entity Framework Core |
+| `▤` | Databases | SQL Server, SQLite |
+| `↗` | Development & DevOps | Git, GitHub Actions, automated tests |
+| `◇` | Security & Architecture | Authentication, applied cryptography, layered architecture |
 
-**Software Developer · C# and .NET · Lisbon, Portugal**
+## Featured project
 
-I build desktop and web applications and APIs. I’m interested in making software easier to maintain and designing security and privacy into everyday product decisions.
+### [PocketVault](https://pocketvault.pt)
 
-## Core technologies
+An academic password manager for Windows. The desktop app stores credentials, notes and documents in an encrypted local vault. The web companion and browser extension are in development.
 
-C# · .NET · ASP.NET Core · REST APIs · WPF · Blazor · Entity Framework Core · SQL Server · SQLite · Git
+**Stack:** C#, .NET, WPF, ASP.NET Core and SQLite. **Project code licence:** AGPL-3.0-only.
 
-## Selected work
+> [!WARNING]
+> Use synthetic data only. PocketVault is not approved for real credentials.
 
-- **[PocketVault](https://pocketvault.pt)** — My academic password manager project. The Windows desktop app stores an encrypted vault locally. The web companion and browser extension are in development. Use synthetic data only.
-- **[GearUp](https://github.com/Rnarciso15/GearUp)** — A Blazor application with authentication and protected navigation.
-- **[Stand-up](https://github.com/Rnarciso15/Stand-up)** — An automotive management project spanning an API, web and Windows clients, and a mobile app.
+[Project website](https://pocketvault.pt) · [Voluntary support](https://buymeacoffee.com/pocketvault)
+
+## Other projects
+
+| Project | Focus |
+|:--|:--|
+| [GearUp](https://github.com/Rnarciso15/GearUp) | Blazor application with authentication and protected navigation. |
+| [Stand-up](https://github.com/Rnarciso15/Stand-up) | Automotive management project with an API and web, desktop and mobile clients. |
+| [Tradeguard](https://github.com/Rnarciso15/Tradeguard) | ASP.NET Core listing management and validation with Identity and SignalR. |
 
 [LinkedIn](https://www.linkedin.com/in/rodrigo-narciso-21886a304/) · [Portfolio](https://github.com/Rnarciso15/Portfolio_Rodrigo)
