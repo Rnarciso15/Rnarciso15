@@ -20,8 +20,7 @@ An academic password manager for Windows. The desktop app stores credentials, no
 
 **Stack:** C#, .NET, WPF, ASP.NET Core and SQLite. **Project code licence:** AGPL-3.0-only.
 
-> [!WARNING]
-> Use synthetic data only. PocketVault is not approved for real credentials.
+*Academic development — currently intended for testing with synthetic data only.*
 
 [Project website](https://pocketvault.pt) · [Voluntary support](https://buymeacoffee.com/pocketvault)
 
