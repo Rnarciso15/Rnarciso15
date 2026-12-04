@@ -4,11 +4,21 @@ I build desktop and web applications and APIs with .NET. I’m particularly inte
 
 ## Toolkit
 
-- **Languages** · C#, JavaScript, SQL, HTML and CSS
-- **Frameworks & platforms** · .NET, ASP.NET Core, WPF, Blazor and Entity Framework Core
-- **Databases** · SQL Server and SQLite
-- **Development & DevOps** · Git, GitHub Actions and automated testing
-- **Security & architecture** · Authentication, applied cryptography and layered architecture
+<img src="assets/toolkit/code.svg" alt="" width="20" height="20"> <strong>Languages</strong><br>
+C#, JavaScript, SQL, HTML and CSS
+
+<img src="assets/toolkit/stack.svg" alt="" width="20" height="20"> <strong>Frameworks & platforms</strong><br>
+.NET, ASP.NET Core, WPF, Blazor and Entity Framework Core
+
+<img src="assets/toolkit/database.svg" alt="" width="20" height="20"> <strong>Databases</strong><br>
+SQL Server and SQLite
+
+<img src="assets/toolkit/git-branch.svg" alt="" width="20" height="20"> <strong>Development & DevOps</strong><br>
+Git, GitHub Actions and automated testing
+
+<img src="assets/toolkit/shield-check.svg" alt="" width="20" height="20"> <strong>Security & architecture</strong><br>
+Authentication, applied cryptography and layered architecture
+
 
 ## Featured project
 
